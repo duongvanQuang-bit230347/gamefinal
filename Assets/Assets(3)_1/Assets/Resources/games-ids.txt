@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Google Play game services IDs. Save this file as res/values/games-ids.xml in your project.-->
+<resources>
+  <!--app_id-->
+  <string name="app_id" translatable="false">1093319970031</string>
+  <!--package_name-->
+  <string name="package_name" translatable="false">com.FDGEntertainment.redball4.gp</string>
+  <!--achievement Running jump star-->
+  <string name="achievement_running_jump_star" translatable="false">CgkI75nL9-gfEAIQAA</string>
+  <!--achievement Pitfall-->
+  <string name="achievement_pitfall" translatable="false">CgkI75nL9-gfEAIQAQ</string>
+  <!--achievement Laid out!-->
+  <string name="achievement_laid_out" translatable="false">CgkI75nL9-gfEAIQAg</string>
+  <!--achievement Hammer of justice-->
+  <string name="achievement_hammer_of_justice" translatable="false">CgkI75nL9-gfEAIQAw</string>
+  <!--achievement Risky star-->
+  <string name="achievement_risky_star" translatable="false">CgkI75nL9-gfEAIQBA</string>
+  <!--achievement Loop of death-->
+  <string name="achievement_loop_of_death" translatable="false">CgkI75nL9-gfEAIQBQ</string>
+  <!--achievement At a blow!-->
+  <string name="achievement_at_a_blow" translatable="false">CgkI75nL9-gfEAIQBg</string>
+  <!--achievement Clever-->
+  <string name="achievement_clever" translatable="false">CgkI75nL9-gfEAIQBw</string>
+  <!--achievement Boss loss-->
+  <string name="achievement_boss_loss" translatable="false">CgkI75nL9-gfEAIQCA</string>
+  <!--achievement Gored to death!-->
+  <string name="achievement_gored_to_death" translatable="false">CgkI75nL9-gfEAIQCQ</string>
+  <!--achievement Scuba ball-->
+  <string name="achievement_scuba_ball" translatable="false">CgkI75nL9-gfEAIQCg</string>
+  <!--achievement Hold on!-->
+  <string name="achievement_hold_on" translatable="false">CgkI75nL9-gfEAIQCw</string>
+  <!--achievement Far side of the moon-->
+  <string name="achievement_far_side_of_the_moon" translatable="false">CgkI75nL9-gfEAIQDA</string>
+  <!--achievement Episode 1 - Perfect-->
+  <string name="achievement_episode_1__perfect" translatable="false">CgkI75nL9-gfEAIQDQ</string>
+  <!--achievement Episode 2 - Perfect-->
+  <string name="achievement_episode_2__perfect" translatable="false">CgkI75nL9-gfEAIQDg</string>
+  <!--achievement Episode 3 - Perfect-->
+  <string name="achievement_episode_3__perfect" translatable="false">CgkI75nL9-gfEAIQDw</string>
+  <!--achievement Assassin ball-->
+  <string name="achievement_assassin_ball" translatable="false">CgkI75nL9-gfEAIQEA</string>
+  <!--achievement Takeoff!-->
+  <string name="achievement_takeoff" translatable="false">CgkI75nL9-gfEAIQEQ</string>
+  <!--achievement The Karate Kid-->
+  <string name="achievement_the_karate_kid" translatable="false">CgkI75nL9-gfEAIQEg</string>
+  <!--achievement Giant slalom-->
+  <string name="achievement_giant_slalom" translatable="false">CgkI75nL9-gfEAIQEw</string>
+  <!--achievement Megamind!-->
+  <string name="achievement_megamind" translatable="false">CgkI75nL9-gfEAIQFA</string>
+  <!--achievement Swing star-->
+  <string name="achievement_swing_star" translatable="false">CgkI75nL9-gfEAIQFQ</string>
+  <!--achievement Easy rider-->
+  <string name="achievement_easy_rider" translatable="false">CgkI75nL9-gfEAIQFg</string>
+  <!--achievement Thanks box!-->
+  <string name="achievement_thanks_box" translatable="false">CgkI75nL9-gfEAIQFw</string>
+  <!--achievement Naughty ninja!-->
+  <string name="achievement_naughty_ninja" translatable="false">CgkI75nL9-gfEAIQGA</string>
+  <!--achievement Half-and-half!-->
+  <string name="achievement_halfandhalf" translatable="false">CgkI75nL9-gfEAIQGQ</string>
+  <!--achievement Almost dead-->
+  <string name="achievement_almost_dead" translatable="false">CgkI75nL9-gfEAIQGg</string>
+  <!--achievement Perfect balance!-->
+  <string name="achievement_perfect_balance" translatable="false">CgkI75nL9-gfEAIQGw</string>
+  <!--achievement Disassembly belt-->
+  <string name="achievement_disassembly_belt" translatable="false">CgkI75nL9-gfEAIQHA</string>
+  <!--achievement Doodle robot-->
+  <string name="achievement_doodle_robot" translatable="false">CgkI75nL9-gfEAIQHQ</string>
+  <!--achievement Undue risk-->
+  <string name="achievement_undue_risk" translatable="false">CgkI75nL9-gfEAIQHg</string>
+  <!--achievement Button traps-->
+  <string name="achievement_button_traps" translatable="false">CgkI75nL9-gfEAIQHw</string>
+  <!--achievement Unsafe chain-->
+  <string name="achievement_unsafe_chain" translatable="false">CgkI75nL9-gfEAIQIA</string>
+  <!--achievement Deadly thanks!-->
+  <string name="achievement_deadly_thanks" translatable="false">CgkI75nL9-gfEAIQIQ</string>
+  <!--achievement Boom box-->
+  <string name="achievement_boom_box" translatable="false">CgkI75nL9-gfEAIQIg</string>
+  <!--achievement Burned down-->
+  <string name="achievement_burned_down" translatable="false">CgkI75nL9-gfEAIQIw</string>
+  <!--achievement Mortal blow-->
+  <string name="achievement_mortal_blow" translatable="false">CgkI75nL9-gfEAIQJA</string>
+  <!--achievement At full speed!-->
+  <string name="achievement_at_full_speed" translatable="false">CgkI75nL9-gfEAIQJQ</string>
+  <!--achievement Top speed-->
+  <string name="achievement_top_speed" translatable="false">CgkI75nL9-gfEAIQJg</string>
+  <!--achievement Maximum speed-->
+  <string name="achievement_maximum_speed" translatable="false">CgkI75nL9-gfEAIQJw</string>
+  <!--achievement Flawless victory-->
+  <string name="achievement_flawless_victory" translatable="false">CgkI75nL9-gfEAIQKA</string>
+  <!--achievement Boring stars-->
+  <string name="achievement_boring_stars" translatable="false">CgkI75nL9-gfEAIQKQ</string>
+  <!--achievement Troublesome stars-->
+  <string name="achievement_troublesome_stars" translatable="false">CgkI75nL9-gfEAIQKg</string>
+  <!--achievement Inhuman stars-->
+  <string name="achievement_inhuman_stars" translatable="false">CgkI75nL9-gfEAIQKw</string>
+  <!--achievement Crazy jumper-->
+  <string name="achievement_crazy_jumper" translatable="false">CgkI75nL9-gfEAIQLA</string>
+  <!--achievement Law of gravity-->
+  <string name="achievement_law_of_gravity" translatable="false">CgkI75nL9-gfEAIQLQ</string>
+  <!--achievement Show mercy-->
+  <string name="achievement_show_mercy" translatable="false">CgkI75nL9-gfEAIQLg</string>
+  <!--achievement God's mercy-->
+  <string name="achievement_gods_mercy" translatable="false">CgkI75nL9-gfEAIQLw</string>
+  <!--achievement Infinite mercy-->
+  <string name="achievement_infinite_mercy" translatable="false">CgkI75nL9-gfEAIQMA</string>
+  <!--achievement Hundred to one-->
+  <string name="achievement_hundred_to_one" translatable="false">CgkI75nL9-gfEAIQMQ</string>
+  <!--achievement Heartlessness-->
+  <string name="achievement_heartlessness" translatable="false">CgkI75nL9-gfEAIQMg</string>
+  <!--achievement Refinement of cruelty-->
+  <string name="achievement_refinement_of_cruelty" translatable="false">CgkI75nL9-gfEAIQMw</string>
+  <!--achievement Star gazer-->
+  <string name="achievement_star_gazer" translatable="false">CgkI75nL9-gfEAIQNA</string>
+  <!--achievement Lodestar-->
+  <string name="achievement_lodestar" translatable="false">CgkI75nL9-gfEAIQNQ</string>
+  <!--achievement Lucky star-->
+  <string name="achievement_lucky_star" translatable="false">CgkI75nL9-gfEAIQNg</string>
+  <!--achievement Episode 1 - Champion-->
+  <string name="achievement_episode_1__champion" translatable="false">CgkI75nL9-gfEAIQOQ</string>
+  <!--achievement Episode 2 - Champion-->
+  <string name="achievement_episode_2__champion" translatable="false">CgkI75nL9-gfEAIQOg</string>
+  <!--achievement Episode 3 - Champion-->
+  <string name="achievement_episode_3__champion" translatable="false">CgkI75nL9-gfEAIQOw</string>
+  <!--achievement Episode 4 - Champion-->
+  <string name="achievement_episode_4__champion" translatable="false">CgkI75nL9-gfEAIQPA</string>
+  <!--achievement Episode 4 - Perfect-->
+  <string name="achievement_episode_4__perfect" translatable="false">CgkI75nL9-gfEAIQPQ</string>
+  <!--achievement Obstacle race-->
+  <string name="achievement_obstacle_race" translatable="false">CgkI75nL9-gfEAIQPg</string>
+  <!--achievement Shove up!-->
+  <string name="achievement_shove_up" translatable="false">CgkI75nL9-gfEAIQPw</string>
+  <!--achievement Slam dunk-->
+  <string name="achievement_slam_dunk" translatable="false">CgkI75nL9-gfEAIQQA</string>
+  <!--achievement Jumping rope-->
+  <string name="achievement_jumping_rope" translatable="false">CgkI75nL9-gfEAIQQQ</string>
+  <!--achievement Snail Bob-->
+  <string name="achievement_snail_bob" translatable="false">CgkI75nL9-gfEAIQQg</string>
+  <!--achievement Amazing zigzag-->
+  <string name="achievement_amazing_zigzag" translatable="false">CgkI75nL9-gfEAIQQw</string>
+  <!--achievement Invincible box-->
+  <string name="achievement_invincible_box" translatable="false">CgkI75nL9-gfEAIQRA</string>
+  <!--achievement Death ray-->
+  <string name="achievement_death_ray" translatable="false">CgkI75nL9-gfEAIQRQ</string>
+  <!--achievement Damn gravitation!-->
+  <string name="achievement_damn_gravitation" translatable="false">CgkI75nL9-gfEAIQRg</string>
+  <!--achievement Safe moon-->
+  <string name="achievement_safe_moon" translatable="false">CgkI75nL9-gfEAIQRw</string>
+  <!--achievement Episode 5 - Champion-->
+  <string name="achievement_episode_5__champion" translatable="false">CgkI75nL9-gfEAIQSQ</string>
+  <!--achievement Episode 5 - Perfect-->
+  <string name="achievement_episode_5__perfect" translatable="false">CgkI75nL9-gfEAIQSg</string>
+  <!--achievement Sucker punch-->
+  <string name="achievement_sucker_punch" translatable="false">CgkI75nL9-gfEAIQSw</string>
+  <!--achievement Rainy day-->
+  <string name="achievement_rainy_day" translatable="false">CgkI75nL9-gfEAIQTA</string>
+  <!--achievement Bunny hop-->
+  <string name="achievement_bunny_hop" translatable="false">CgkI75nL9-gfEAIQTQ</string>
+  <!--achievement Lucky ball-->
+  <string name="achievement_lucky_ball" translatable="false">CgkI75nL9-gfEAIQTg</string>
+  <!--achievement Big bang-->
+  <string name="achievement_big_bang" translatable="false">CgkI75nL9-gfEAIQTw</string>
+  <!--achievement Perfect soldier-->
+  <string name="achievement_perfect_soldier" translatable="false">CgkI75nL9-gfEAIQUA</string>
+  <!--achievement Brave knight-->
+  <string name="achievement_brave_knight" translatable="false">CgkI75nL9-gfEAIQUQ</string>
+  <!--achievement Walking on spikes-->
+  <string name="achievement_walking_on_spikes" translatable="false">CgkI75nL9-gfEAIQUg</string>
+  <!--leaderboard Time Attack (v.13)-->
+  <string name="leaderboard_time_attack_v.13" translatable="false">CgkI75nL9-gfEAIQUw</string>
+  <!--leaderboard Time Attack (v1.1)-->
+  <string name="leaderboard_time_attack_v1.1" translatable="false">CgkI75nL9-gfEAIQSA</string>
+  <!--leaderboard Time Attack-->
+  <string name="leaderboard_time_attack" translatable="false">CgkI75nL9-gfEAIQOA</string>
+</resources>
